@@ -1,1 +1,1 @@
-[Home](w00tw00t!)
+[Go to your HOME](Home)
